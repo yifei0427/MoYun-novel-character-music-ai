@@ -1,6 +1,6 @@
 # projects
 
-这是一个基于 [Next.js 16](https://nextjs.org) + [shadcn/ui](https://ui.shadcn.com) 的全栈应用项目，由扣子编程 CLI 创建。
+这是一个基于 [Next.js 16](https://nextjs.org) + [shadcn/ui](https://ui.shadcn.com) 的全栈应用项目，可以接收用户输入的选段，分析人物性格、人物情感，并生成相应的人物主题音乐。
 
 ## 快速开始
 
